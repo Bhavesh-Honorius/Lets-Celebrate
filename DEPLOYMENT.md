@@ -1,10 +1,10 @@
 # Vercel deployment
 
-The app uses the standard Next.js App Router build and needs no custom `vercel.json`. This checkout has not been connected to GitHub or Vercel. A production deployment also needs real MongoDB Atlas and Ably credentials.
+The app uses the standard Next.js App Router build and needs no custom `vercel.json`. This checkout is pushed to the public GitHub repository `Bhavesh-Honorius/Lets-Celebrate` on `main`, but it is not connected to a Vercel project. A production deployment also needs real MongoDB Atlas and Ably credentials.
 
 ## 1. Push the project to GitHub
 
-Create a repository named `caketogether`, then initialize this folder as a Git repository, commit the project, add the GitHub remote, and push the production branch. Keep `.env.local` out of Git; `.gitignore` already excludes `.env*` while retaining `.env.example`.
+The code is committed and pushed to `https://github.com/Bhavesh-Honorius/Lets-Celebrate` on `main`. Keep `.env.local` out of Git; `.gitignore` already excludes `.env*` while retaining `.env.example`.
 
 ## 2. Import it into Vercel
 
@@ -33,7 +33,6 @@ After deploying with all variables configured, verify registration and login, cr
 
 ## Current blockers
 
-- No Git repository or remote is configured in this folder.
 - No `vercel` CLI is installed and no Vercel project is linked.
 - `.env.local` is absent; no MongoDB Atlas URI or Ably API key is configured.
 - The build and local permission tests pass, but production service and multi-browser checks still need credentials and a deployed environment.

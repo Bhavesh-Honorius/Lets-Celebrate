@@ -38,7 +38,7 @@ Room details are hidden for private, password protected, and approval gated room
 
 ## Phase 9 — Deployment
 
-The production build is Vercel-compatible, and `.github/workflows/ci.yml` runs tests, lint, and build on pushes and pull requests to `main`. No GitHub repository or Vercel project is connected yet. Production needs `MONGODB_URI`, `AUTH_SECRET`, `AUTH_URL`, and `ABLY_API_KEY` configured in Vercel. See [DEPLOYMENT.md](./DEPLOYMENT.md) for setup and verification steps. Do not mark the app deployed until the services are configured and two-client room behavior is verified.
+The project is pushed to the public GitHub repository `Bhavesh-Honorius/Lets-Celebrate` on `main`. `.github/workflows/ci.yml` runs tests, lint, and build on pushes and pull requests. No Vercel project is connected yet. Production needs `MONGODB_URI`, `AUTH_SECRET`, `AUTH_URL`, and `ABLY_API_KEY` configured in Vercel. See [DEPLOYMENT.md](./DEPLOYMENT.md) for setup and verification steps. Do not mark the app deployed until the services are configured and two-client room behavior is verified.
 
 ## Run locally
 
@@ -74,6 +74,6 @@ Copy `.env.example` to `.env.local`, then configure `MONGODB_URI`, `AUTH_SECRET`
 - Done: Phase 6 Ably scoped token authorization, room update notifications, online presence, and refresh from server-authoritative MongoDB state.
 - In progress: Phase 7 wishes, emoji reactions, host-selected memory recap, and invitation sharing are implemented; QR code invitations and video recap remain pending.
 - In progress: Phase 8 room authorization, rate limits, security headers, and unit permission tests are implemented; service-backed integration and end-to-end testing remain pending.
-- Pending: Phase 9 GitHub/Vercel connection and production deployment. No Atlas or Ably production credentials are configured.
+- In progress: Phase 9 code is pushed to GitHub; Vercel connection and production deployment are pending. No Atlas or Ably production credentials are configured.
 - Done: MongoDB connection and environment validation foundations (no live Atlas credentials configured).
 - Pending: QR code invitations, celebration video recap, password reset email delivery, optional social sign-in, and deployment. Live Ably behavior needs a configured `ABLY_API_KEY` to validate against the service.
